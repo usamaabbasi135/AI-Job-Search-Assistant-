@@ -6,3 +6,10 @@ openai
 sqlalchemy
 python-dotenv
 tqdm
+PyMuPDF
+python-docx
+langchain
+langchain-openai
+pydantic
+python-dotenv
+
