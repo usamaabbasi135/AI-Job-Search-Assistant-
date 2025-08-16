@@ -3,6 +3,16 @@ from schema import Profile
 import re
 from copy import deepcopy
 
+def _norm_list(xs: List[str]) -> List[str]:
+    """Normalize a list of strings: trim, lowercase, deduplicate (order-preserving)."""
+    seen, out = set(), []
+    for x in xs or []:
+        s = (x or "").strip().lower()
+        if s and s not in seen:
+            seen.add(s)
+            out.append(s)
+    return out
+
 def _ensure_list(value: Any) -> List[str]:
     """Coerce any value to a list of strings.
 

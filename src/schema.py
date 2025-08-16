@@ -4,7 +4,7 @@ from typing import List, Optional
 class EducationItem(BaseModel):
     degree: Optional[str] = None
     institution: Optional[str] = None
-    year: Optional[str] = None
+    year: Optional[int] = None
 
 class Locations(BaseModel):
     current: Optional[str] = None
